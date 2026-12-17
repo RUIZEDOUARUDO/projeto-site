@@ -16,3 +16,10 @@ main{
     padding: 10px;
     box-shadow: 3px 3px 5px black;
 }
+img{
+    width: 300px;
+}
+.lado{
+    float: right;
+    width: 150px;
+}
